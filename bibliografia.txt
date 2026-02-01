@@ -1,1 +1,1 @@
-Chacon, S. and Straub, B. Pro Git. Apress.
+Chacon, S. and Straub, B. Pro Git. Apress. Loeliger, J. and Mccullough, M. Version control with Git. O' Reilly.
